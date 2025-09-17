@@ -1,0 +1,20 @@
+/* App.css */
+
+/* Sidebar active link */
+.sidebar-active {
+  background-color: #4338ca; /* indigo-700 */
+  font-weight: 600;
+}
+
+/* Navbar user avatar */
+.user-avatar {
+  background-color: #4f46e5; /* indigo-600 */
+  color: white;
+  font-weight: bold;
+}
+
+/* Card hover effect */
+.card-hover:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s ease;
+}
